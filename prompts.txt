@@ -1,0 +1,5 @@
+Prompt 1: Explique o Teste de Turing
+Prompt 2: Explique o teste de Turing para uma turma de primeiro semestre de Ciência da Computação. Considere que os alunos já são familiarizados com conceitos básicos de Machine Learning e Processamento de Linguagem Natural. Sua resposta deve estar em formato de texto corrido.
+Prompt 3: Gere um pequeno programa que calcula a soma de elementos em um vetor
+Prompt 4: Gere um pequeno programa que calcula a soma de itens em um vetor. O programa deve estar escrito na linguagem Javascript de forma recursiva, adicionando comentários que explicam o passo a passo do código.
+
